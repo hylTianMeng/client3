@@ -1,0 +1,23 @@
+nohup: ignoring input
+[Sat May 30 16:12:57 UTC 2026] 从 training_data_2/run_20260530_160537/latest_model.pt 恢复训练 (restart=0)
+[Sat May 30 16:12:57 UTC 2026] 启动训练...
+Device: cuda
+Run directory: training_data_2/run_20260530_161259
+Training: P1(puct) vs P2(puct)
+  collect_for_team=None, temperature=0.0
+Init: P1=random, P2=random
+Workers: 4 thread(s)
+Loaded model from training_data_2/run_20260530_160537/latest_model.pt
+Baseline model saved to training_data_2/run_20260530_161259/baseline_model.pt
+Pre-loading replay buffer from folder: training_data_2/run_20260530_160537
+  [ReplayBuffer] Loaded 816 examples from 2 files in training_data_2/run_20260530_160537, buffer=816
+Training iterations:   0%|          | 0/80 [00:00<?, ?it/s]
+========================= Iteration 1 =========================
+
+Self-play (multi-proc):   0%|          | 0/4 [00:00<?, ?game/s][A
+Self-play (multi-proc):   0%|          | 0/4 [01:42<?, ?game/s, p1=0, p2=1, D=0, p1%=0.0%, p2%=100.0%][A
+Self-play (multi-proc):  25%|██▌       | 1/4 [01:42<05:08, 102.88s/game, p1=0, p2=1, D=0, p1%=0.0%, p2%=100.0%][A
+Self-play (multi-proc):  25%|██▌       | 1/4 [01:56<05:08, 102.88s/game, p1=0, p2=1, D=1, p1%=0.0%, p2%=50.0%] [A
+Self-play (multi-proc):  50%|█████     | 2/4 [01:56<01:40, 50.48s/game, p1=0, p2=1, D=1, p1%=0.0%, p2%=50.0%] [A
+Self-play (multi-proc):  50%|█████     | 2/4 [02:00<01:40, 50.48s/game, p1=0, p2=2, D=1, p1%=0.0%, p2%=66.7%][A
+Self-play (multi-proc):  75%|███████▌  | 3/4 [02:00<00:29, 29.13s/game, p1=0, p2=2, D=1, p1%=0.0%, p2%=66.7%][A
